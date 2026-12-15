@@ -1,0 +1,25 @@
+[package]
+name = "configy"
+description = "Configy — settings for the tools I build, starting with Discord Rich Presence"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+default-run = "configy"
+
+[lib]
+name = "configy_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.8", features = [] }
+
+[dependencies]
+# Same pinned Tauri set as Sendme and Vaulty, known to build with this toolchain.
+tauri = { version = "=2.11.6", features = [] }
+tauri-macros = "=2.6.3"
+tauri-runtime = "=2.11.3"
+# Cargo.lock also pins tauri-codegen at 2.6.3. Don't `cargo update` it on its own.
+tauri-plugin-single-instance = "2"
+serde = { version = "1.0", features = ["derive"] }
+# preserve_order: config files keep the key order their owner wrote.
+serde_json = { version = "1.0", features = ["preserve_order"] }

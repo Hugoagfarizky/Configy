@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>Configy logo</title>
+<style>body{margin:0;display:grid;grid-template-columns:1fr 1fr}section{padding:20px}.d{background:#1a1918}.l{background:#f0eee6}div{display:flex;gap:14px;align-items:center;margin:10px 0}</style>
+<script>
+const f=['family/kairo-logo','family/vaulty-logo','family/nexo-logo','family/sendme-logo','concepts/concept-1','concepts/concept-2','concepts/concept-3'];
+for(const c of ['l','d'])document.write(`<section class=${c}>`+[80,32,16].map(s=>`<div>${f.map(n=>`<img src="${n}.svg" width=${s} height=${s}>`).join('')}</div>`).join('')+'</section>')
+</script>

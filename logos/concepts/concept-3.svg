@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Configy app mark (rose). Same family as Kairo, Vaulty, Nexo and Sendme: coloured tile, white stem, two tinted blades. -->
+  <defs>
+    <linearGradient id="configy-tile" x1="20" y1="4" x2="108" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BE123C" />
+      <stop offset="100%" stop-color="#6B0A24" />
+    </linearGradient>
+  </defs>
+  <rect id="tile" x="4" y="4" width="120" height="120" rx="28" fill="url(#configy-tile)" />
+  <g id="icon" transform="translate(12.8 12.8) scale(0.8)">
+    <polygon points="18,108 46,108 54,20 26,20" fill="#FFFFFF" />
+    <polygon points="59,20 114,20 92,46 56.6,46" fill="#FECDD3" />
+    <polygon points="53.4,82 92,82 110,108 51,108" fill="#FDA4AF" />
+  </g>
+</svg>

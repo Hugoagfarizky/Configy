@@ -1,0 +1,630 @@
+{
+  "base": {
+    "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+    "smallImageText": "{statusVerbose}",
+    "byStatus": {
+      "working": {
+        "details": "Working in {project}",
+        "state": "{todayCostFmt} · {currentToolPretty} · {currentFilePretty} · {toolElapsed} · {tokensLabel}",
+        "largeImageText": "Working on a {fileLang} file",
+        "rotation": [
+          {
+            "details": "{sessionMilestoneLabel} · {project}",
+            "state": "{allCostFmt}",
+            "requires": [
+              "sessionMilestoneHit"
+            ]
+          }
+        ]
+      },
+      "notification": {
+        "details": "Waiting on you in {projectPretty}",
+        "state": "{cwd} · {messagesLabel}"
+      },
+      "idle": {
+        "details": "Idle in {project}",
+        "state": "{todayCostFmt} · {modelPretty} · {todayHours} today",
+        "rotation": [
+          {
+            "details": "Model split",
+            "state": "{allCostFmt} · {modelSplitLabel}",
+            "requires": [
+              "modelSplitLabel"
+            ]
+          },
+          {
+            "details": "{allHours} on Claude all-time",
+            "state": "{allCostFmt} · {allSessionsLabel}",
+            "requires": "allSessions"
+          }
+        ]
+      }
+    },
+    "buttons": [
+      {
+        "label": "Get it",
+        "url": "https://example.com"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "hidden": [],
+      "layout": {
+        "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working in {project}",
+            "state": "{todayCostFmt} · {currentToolPretty} · {currentFilePretty} · {toolElapsed} · {tokensLabel}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel} · {project}",
+                "state": "{allCostFmt}",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you in {projectPretty}",
+            "state": "{cwd} · {messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle in {project}",
+            "state": "{todayCostFmt} · {modelPretty} · {todayHours} today",
+            "rotation": [
+              {
+                "details": "Model split",
+                "state": "{allCostFmt} · {modelSplitLabel}",
+                "requires": [
+                  "modelSplitLabel"
+                ]
+              },
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allCostFmt} · {allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "project"
+      ],
+      "layout": {
+        "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working",
+            "state": "{todayCostFmt} · {currentToolPretty} · {currentFilePretty} · {toolElapsed} · {tokensLabel}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel}",
+                "state": "{allCostFmt}",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you",
+            "state": "{messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle",
+            "state": "{todayCostFmt} · {modelPretty} · {todayHours} today",
+            "rotation": [
+              {
+                "details": "Model split",
+                "state": "{allCostFmt} · {modelSplitLabel}",
+                "requires": [
+                  "modelSplitLabel"
+                ]
+              },
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allCostFmt} · {allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "cost"
+      ],
+      "layout": {
+        "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working in {project}",
+            "state": "{currentToolPretty} · {currentFilePretty} · {toolElapsed} · {tokensLabel}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel} · {project}",
+                "state": "",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you in {projectPretty}",
+            "state": "{cwd} · {messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle in {project}",
+            "state": "{modelPretty} · {todayHours} today",
+            "rotation": [
+              {
+                "details": "Model split",
+                "state": "{modelSplitLabel}",
+                "requires": [
+                  "modelSplitLabel"
+                ]
+              },
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "model"
+      ],
+      "layout": {
+        "largeImageText": "{allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working in {project}",
+            "state": "{todayCostFmt} · {currentToolPretty} · {currentFilePretty} · {toolElapsed} · {tokensLabel}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel} · {project}",
+                "state": "{allCostFmt}",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you in {projectPretty}",
+            "state": "{cwd} · {messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle in {project}",
+            "state": "{todayCostFmt} · {todayHours} today",
+            "rotation": [
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allCostFmt} · {allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "tool"
+      ],
+      "layout": {
+        "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+        "smallImageText": "{status}",
+        "byStatus": {
+          "working": {
+            "details": "Working in {project}",
+            "state": "{todayCostFmt} · {currentFilePretty} · {tokensLabel}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel} · {project}",
+                "state": "{allCostFmt}",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you in {projectPretty}",
+            "state": "{cwd} · {messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle in {project}",
+            "state": "{todayCostFmt} · {modelPretty} · {todayHours} today",
+            "rotation": [
+              {
+                "details": "Model split",
+                "state": "{allCostFmt} · {modelSplitLabel}",
+                "requires": [
+                  "modelSplitLabel"
+                ]
+              },
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allCostFmt} · {allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "file"
+      ],
+      "layout": {
+        "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working in {project}",
+            "state": "{todayCostFmt} · {currentToolPretty} · {toolElapsed} · {tokensLabel}",
+            "largeImageText": "",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel} · {project}",
+                "state": "{allCostFmt}",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you in {projectPretty}",
+            "state": "{cwd} · {messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle in {project}",
+            "state": "{todayCostFmt} · {modelPretty} · {todayHours} today",
+            "rotation": [
+              {
+                "details": "Model split",
+                "state": "{allCostFmt} · {modelSplitLabel}",
+                "requires": [
+                  "modelSplitLabel"
+                ]
+              },
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allCostFmt} · {allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "tokens"
+      ],
+      "layout": {
+        "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working in {project}",
+            "state": "{todayCostFmt} · {currentToolPretty} · {currentFilePretty} · {toolElapsed}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel} · {project}",
+                "state": "{allCostFmt}",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you in {projectPretty}",
+            "state": "{cwd} · {messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle in {project}",
+            "state": "{todayCostFmt} · {modelPretty} · {todayHours} today",
+            "rotation": [
+              {
+                "details": "Model split",
+                "state": "{allCostFmt} · {modelSplitLabel}",
+                "requires": [
+                  "modelSplitLabel"
+                ]
+              },
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allCostFmt} · {allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "messages"
+      ],
+      "layout": {
+        "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working in {project}",
+            "state": "{todayCostFmt} · {currentToolPretty} · {currentFilePretty} · {toolElapsed} · {tokensLabel}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel} · {project}",
+                "state": "{allCostFmt}",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you in {projectPretty}",
+            "state": "{cwd}"
+          },
+          "idle": {
+            "details": "Idle in {project}",
+            "state": "{todayCostFmt} · {modelPretty} · {todayHours} today",
+            "rotation": [
+              {
+                "details": "Model split",
+                "state": "{allCostFmt} · {modelSplitLabel}",
+                "requires": [
+                  "modelSplitLabel"
+                ]
+              },
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allCostFmt} · {allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "rotation"
+      ],
+      "layout": {
+        "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working in {project}",
+            "state": "{todayCostFmt} · {currentToolPretty} · {currentFilePretty} · {toolElapsed} · {tokensLabel}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": []
+          },
+          "notification": {
+            "details": "Waiting on you in {projectPretty}",
+            "state": "{cwd} · {messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle in {project}",
+            "state": "{todayCostFmt} · {modelPretty} · {todayHours} today",
+            "rotation": []
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "button"
+      ],
+      "layout": {
+        "largeImageText": "{modelPretty} · {allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working in {project}",
+            "state": "{todayCostFmt} · {currentToolPretty} · {currentFilePretty} · {toolElapsed} · {tokensLabel}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel} · {project}",
+                "state": "{allCostFmt}",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you in {projectPretty}",
+            "state": "{cwd} · {messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle in {project}",
+            "state": "{todayCostFmt} · {modelPretty} · {todayHours} today",
+            "rotation": [
+              {
+                "details": "Model split",
+                "state": "{allCostFmt} · {modelSplitLabel}",
+                "requires": [
+                  "modelSplitLabel"
+                ]
+              },
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allCostFmt} · {allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": []
+      }
+    },
+    {
+      "hidden": [
+        "cost",
+        "project",
+        "model"
+      ],
+      "layout": {
+        "largeImageText": "{allHours} on Claude · {streakLabel}",
+        "smallImageText": "{statusVerbose}",
+        "byStatus": {
+          "working": {
+            "details": "Working",
+            "state": "{currentToolPretty} · {currentFilePretty} · {toolElapsed} · {tokensLabel}",
+            "largeImageText": "Working on a {fileLang} file",
+            "rotation": [
+              {
+                "details": "{sessionMilestoneLabel}",
+                "state": "",
+                "requires": [
+                  "sessionMilestoneHit"
+                ]
+              }
+            ]
+          },
+          "notification": {
+            "details": "Waiting on you",
+            "state": "{messagesLabel}"
+          },
+          "idle": {
+            "details": "Idle",
+            "state": "{todayHours} today",
+            "rotation": [
+              {
+                "details": "{allHours} on Claude all-time",
+                "state": "{allSessionsLabel}",
+                "requires": "allSessions"
+              }
+            ]
+          }
+        },
+        "buttons": [
+          {
+            "label": "Get it",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    {
+      "hidden": [
+        "project",
+        "cost",
+        "model",
+        "tool",
+        "file",
+        "tokens",
+        "messages",
+        "rotation",
+        "button"
+      ],
+      "layout": {
+        "largeImageText": "{allHours} on Claude · {streakLabel}",
+        "smallImageText": "{status}",
+        "byStatus": {
+          "working": {
+            "details": "Working",
+            "state": "",
+            "largeImageText": "",
+            "rotation": []
+          },
+          "notification": {
+            "details": "Waiting on you",
+            "state": ""
+          },
+          "idle": {
+            "details": "Idle",
+            "state": "{todayHours} today",
+            "rotation": []
+          }
+        },
+        "buttons": []
+      }
+    }
+  ]
+}
