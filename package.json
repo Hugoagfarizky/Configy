@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test src/tools/presence/claudeTemplate.test.ts",
     "tauri": "tauri",
+    "patch:claude-rpc": "node scripts/patch-claude-rpc.mjs",
     "icons": "tauri icon logos/export/configy-logo.svg"
   },
   "dependencies": {
